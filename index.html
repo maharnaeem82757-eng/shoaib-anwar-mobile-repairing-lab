@@ -111,7 +111,53 @@ footer{border-top:1px solid var(--line);padding:52px 0 34px;background:#ffe4e4;c
 @media(max-width:900px){.expert{grid-template-columns:1fr}.expert>img{height:420px}}
 .float-book{position:fixed;right:20px;bottom:20px;z-index:60}
 @media(max-width:900px){.hero-grid,.booking,.diag-out{grid-template-columns:1fr}.grid.c3,.grid.c2{grid-template-columns:1fr}nav.links{display:none}.hero{padding-top:128px}section{padding:64px 0}}
-.photo-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}.photo-grid figure{margin:0;border-radius:18px;overflow:hidden;box-shadow:0 14px 30px rgba(0,0,0,.12)}.photo-grid img{width:100%;height:260px;object-fit:cover;display:block}.photo-grid figcaption{padding:10px;font-weight:700;font-size:13px;text-align:center;background:#fff}.ba-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.ba-grid figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:0 16px 36px rgba(0,0,0,.13);background:#fff}.ba-grid img{width:100%;display:block}.ba-grid figcaption{padding:12px;font-weight:800;text-align:center}@media(max-width:900px){.photo-grid{grid-template-columns:repeat(2,1fr)}.ba-grid{grid-template-columns:1fr}}.socials{display:flex;gap:12px;flex-wrap:wrap}.socials a{display:inline-flex;align-items:center;gap:9px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:10px 18px;font-weight:800;color:var(--text);text-decoration:none;transition:.25s}.socials a:hover{transform:translateY(-3px);border-color:var(--gold);box-shadow:0 12px 26px rgba(220,38,38,.16)}.socials svg{width:22px;height:22px}.topbar{background:#dc2626;color:#fff;font-size:13px;font-weight:700}.topbar .wrap{display:flex;justify-content:space-between;align-items:center;padding:7px 20px;gap:14px;flex-wrap:wrap}.topbar a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:6px}.topbar svg{width:17px;height:17px}.topbar .tsocials{display:flex;gap:16px}header{top:0}</style>
+.photo-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}.photo-grid figure{margin:0;border-radius:18px;overflow:hidden;box-shadow:0 14px 30px rgba(0,0,0,.12)}.photo-grid img{width:100%;height:260px;object-fit:cover;display:block}.photo-grid figcaption{padding:10px;font-weight:700;font-size:13px;text-align:center;background:#fff}.ba-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.ba-grid figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:0 16px 36px rgba(0,0,0,.13);background:#fff}.ba-grid img{width:100%;display:block}.ba-grid figcaption{padding:12px;font-weight:800;text-align:center}@media(max-width:900px){.photo-grid{grid-template-columns:repeat(2,1fr)}.ba-grid{grid-template-columns:1fr}}.socials{display:flex;gap:12px;flex-wrap:wrap}.socials a{display:inline-flex;align-items:center;gap:9px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:10px 18px;font-weight:800;color:var(--text);text-decoration:none;transition:.25s}.socials a:hover{transform:translateY(-3px);border-color:var(--gold);box-shadow:0 12px 26px rgba(220,38,38,.16)}.socials svg{width:22px;height:22px}.topbar{background:#dc2626;color:#fff;font-size:13px;font-weight:700}.topbar .wrap{display:flex;justify-content:space-between;align-items:center;padding:7px 20px;gap:14px;flex-wrap:wrap}.topbar a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:6px}.topbar svg{width:17px;height:17px}.topbar .tsocials{display:flex;gap:16px}header{top:0}
+@media(max-width:900px){
+ .wrap{padding:0 16px}
+ .topbar .wrap{justify-content:center;text-align:center;padding:7px 10px}
+ .topbar .tsocials{gap:14px}
+ header .nav{gap:10px;padding:10px 0}
+ header .btn{padding:10px 14px;font-size:13px}
+ .logo{font-size:16px}.logo small{font-size:10px}
+ .hero{padding:44px 0 54px}
+ .hero-grid{gap:30px}
+ h1{font-size:40px!important;line-height:1.08}
+ h2{font-size:31px!important;line-height:1.15}
+ .lead{font-size:16px}
+ .hero-cta{flex-direction:column;align-items:stretch}
+ .hero-cta .btn{justify-content:center;width:100%}
+ .trust{grid-template-columns:1fr;gap:12px}
+ .phone{max-width:100%}
+ .hero-img{height:320px!important}
+ section{padding:52px 0}
+ .grid.c3,.grid.c2{grid-template-columns:1fr}
+ .brands{grid-template-columns:repeat(2,1fr);gap:12px}
+ .brand-card img{height:140px;padding:8px}
+ .photo-grid{grid-template-columns:repeat(2,1fr)}
+ .photo-grid img{height:190px}
+ .gallery{grid-template-columns:1fr}
+ .gallery img{height:230px}
+ .expert{grid-template-columns:1fr}
+ .expert>img{height:380px}
+ .expert-imgs{grid-template-columns:1fr}
+ .expert-imgs img{height:220px}
+ .socials a{padding:9px 14px;font-size:14px}
+ .booking{gap:26px}
+ input,select,textarea{font-size:16px}
+ .foot{grid-template-columns:1fr;gap:26px}
+ .float-book{right:14px;bottom:14px;padding:13px 18px}
+ .symptoms{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:420px){
+ h1{font-size:34px!important}
+ .brands{grid-template-columns:repeat(2,1fr)}
+ .brand-card b{font-size:15px}
+ .photo-grid img{height:160px}
+ header .btn{display:none}
+}
+img{max-width:100%}
+body{overflow-x:hidden}
+</style>
 </head>
 <body>
 <div class="topbar"><div class="wrap"><span>Hafeez Center, Lahore · Call / WhatsApp <a href="tel:+923019090577">+92 301 9090577</a></span><span class="tsocials"><a href="https://www.facebook.com/shoaibanwar.mhar" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="#fff"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12z"/></svg> Facebook</a><a href="https://www.instagram.com/mhar1219" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.3" fill="#fff" stroke="none"/></svg> Instagram</a><a href="https://www.tiktok.com/@shoaib__mhar" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="#fff"><path d="M16.6 3c.4 2.2 1.8 3.6 4.1 3.8v3c-1.6 0-3-.5-4.1-1.3v6.3c0 3.5-2.4 5.7-5.6 5.7A5.5 5.5 0 0 1 5.4 15c0-3.2 2.6-5.6 6-5.4v3.1c-1.6-.3-2.9.8-2.9 2.3 0 1.4 1.1 2.4 2.5 2.4 1.5 0 2.6-1.1 2.6-2.9V3h3z"/></svg> TikTok</a></span></div></div>
@@ -143,6 +189,22 @@ footer{border-top:1px solid var(--line);padding:52px 0 34px;background:#ffe4e4;c
 </div></div>
 </div></div>
 
+<section id="doorstep"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">Doorstep Repair · All Lahore</div><h2>Broken Phone? <span class="gold">We Come To You.</span></h2><p>No traffic. No waiting in the market. No handing your phone to a stranger. Shoaib Anwar Mobile Repairing Lab brings expert repairing to your doorstep — anywhere in Lahore.</p></div>
+<div class="grid c3">
+<div class="card"><div class="tag">Most Loved</div><div class="ico">🏠</div><h3>Repair At Your Home</h3><p>Screen, battery, charging and many repairs done right in front of you at your home or office. Watch every step, keep your data private, and use your phone again within hours — not days.</p></div>
+<div class="card"><div class="tag">Zero Effort</div><div class="ico">🛵</div><h3>Pick-Up &amp; Drop</h3><p>Board-level or complex fault? We collect your phone from your doorstep, repair it in our Hafeez Center lab, test it fully, and deliver it back to you — safely and on time.</p></div>
+<div class="card"><div class="tag">All Lahore</div><div class="ico">📍</div><h3>Every Area Covered</h3><p>Gulberg, DHA, Johar Town, Model Town, Wapda Town, Bahria Town, Cantt, Township, Sabzazar and every corner of Lahore. One WhatsApp message and we are on our way.</p></div>
+</div>
+<div class="grid c2 steps" style="margin-top:22px">
+<div class="card step"><h3>Message On WhatsApp</h3><p>Tell us your phone model and the problem. Get a clear quote before we move — no hidden charges, ever.</p></div>
+<div class="card step"><h3>We Reach Your Doorstep</h3><p>Our expert arrives at your home or office at the agreed time, anywhere in Lahore.</p></div>
+<div class="card step"><h3>Repair Or Pick-Up</h3><p>Minor repairs are fixed in front of you. Complex faults are collected for lab repair with a proper booking reference.</p></div>
+<div class="card step"><h3>Delivered Back, Tested</h3><p>Your phone returns fully tested — touch, display, charging, camera and network — backed by warranty support.</p></div>
+</div>
+<div style="text-align:center;margin-top:36px"><h3 style="font-size:28px;margin-bottom:10px">Your phone deserves better than a drawer.</h3><p style="color:var(--muted);margin-bottom:22px">Book doorstep repair today and get it fixed without leaving home.</p><a class="btn wa-btn" href="https://wa.me/923019090577?text=Hello!%20I%20need%20doorstep%20mobile%20repair%20in%20Lahore." target="_blank" rel="noopener">Book Doorstep Repair on WhatsApp</a> <a class="btn ghost" href="tel:+923019090577">Call +92 301 9090577</a></div>
+</div></section>
+
 <section id="diagnosis"><div class="wrap">
 <div class="sec-head"><div class="eyebrow">Instant Diagnosis</div><h2>What's Wrong With <span class="gold">Your Phone?</span></h2><p>Tap your symptom and see the likely cause and the right repair — before you even visit the lab.</p></div>
 <div class="diag">
@@ -159,21 +221,6 @@ footer{border-top:1px solid var(--line);padding:52px 0 34px;background:#ffe4e4;c
 <div class="grid c3" id="serviceGrid"></div>
 </div></section>
 
-<section id="doorstep"><div class="wrap">
-<div class="sec-head"><div class="eyebrow">Doorstep Repair · All Lahore</div><h2>Broken Phone? <span class="gold">We Come To You.</span></h2><p>No traffic. No waiting in the market. No handing your phone to a stranger. Shoaib Anwar Mobile Repairing Lab brings expert repairing to your doorstep — anywhere in Lahore.</p></div>
-<div class="grid c3">
-<div class="card"><div class="tag">Most Loved</div><div class="ico">🏠</div><h3>Repair At Your Home</h3><p>Screen, battery, charging and many repairs done right in front of you at your home or office. Watch every step, keep your data private, and use your phone again within hours — not days.</p></div>
-<div class="card"><div class="tag">Zero Effort</div><div class="ico">🛵</div><h3>Pick-Up &amp; Drop</h3><p>Board-level or complex fault? We collect your phone from your doorstep, repair it in our Hafeez Center lab, test it fully, and deliver it back to you — safely and on time.</p></div>
-<div class="card"><div class="tag">All Lahore</div><div class="ico">📍</div><h3>Every Area Covered</h3><p>Gulberg, DHA, Johar Town, Model Town, Wapda Town, Bahria Town, Cantt, Township, Sabzazar and every corner of Lahore. One WhatsApp message and we are on our way.</p></div>
-</div>
-<div class="grid c2 steps" style="margin-top:22px">
-<div class="card step"><h3>Message On WhatsApp</h3><p>Tell us your phone model and the problem. Get a clear quote before we move — no hidden charges, ever.</p></div>
-<div class="card step"><h3>We Reach Your Doorstep</h3><p>Our expert arrives at your home or office at the agreed time, anywhere in Lahore.</p></div>
-<div class="card step"><h3>Repair Or Pick-Up</h3><p>Minor repairs are fixed in front of you. Complex faults are collected for lab repair with a proper booking reference.</p></div>
-<div class="card step"><h3>Delivered Back, Tested</h3><p>Your phone returns fully tested — touch, display, charging, camera and network — backed by warranty support.</p></div>
-</div>
-<div style="text-align:center;margin-top:36px"><h3 style="font-size:28px;margin-bottom:10px">Your phone deserves better than a drawer.</h3><p style="color:var(--muted);margin-bottom:22px">Book doorstep repair today and get it fixed without leaving home.</p><a class="btn wa-btn" href="https://wa.me/923019090577?text=Hello!%20I%20need%20doorstep%20mobile%20repair%20in%20Lahore." target="_blank" rel="noopener">Book Doorstep Repair on WhatsApp</a> <a class="btn ghost" href="tel:+923019090577">Call +92 301 9090577</a></div>
-</div></section>
 
 <section><div class="wrap">
 <div class="sec-head"><div class="eyebrow">Brands We Repair</div><h2>Every Brand. <span class="gold">Every Model.</span></h2><p>Tap your brand to start a booking for your device.</p></div>
